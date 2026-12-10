@@ -1,34 +1,25 @@
-# 📚 My Papers
+# My Papers
 
-A small web app to keep all your college question papers and notes in one place,
-organised as **Semester → Subject → Type**.
+**All your college question papers and notes in one place.**
 
-Types: **Test 1**, **Test 2**, **Exam**, **Modules**, **Q&A**
+My Papers is a personal study library. Instead of hunting through WhatsApp groups and photo galleries before an exam, you keep every paper neatly organised as **Semester → Subject → Type**.
 
-## Start it
+## What you can store
 
-```bash
-npm install
-npm start
-```
+- **Test 1** and **Test 2** papers
+- **Exam** papers
+- **Module notes**
+- **Q&A** sheets
 
-Then open http://localhost:4000 on your laptop.
+PDFs and photos both work.
 
-## Open it on your phone
+## Why it's handy
 
-1. Connect your phone to the **same Wi-Fi** as the laptop.
-2. When you run `npm start`, the terminal prints a line like
-   `On your phone (same Wi-Fi): http://192.168.1.5:4000`. Open that address on your phone.
-3. If Windows asks whether to allow Node.js through the firewall, allow it on **Private networks**.
+- **Use it on your laptop and your phone.** Any device on the same Wi-Fi can open it.
+- **Snap papers straight from your phone camera** and they're saved under the right subject.
+- **Find anything in seconds** by picking the semester and subject.
+- Everything stays on your own computer, so you're in control of your files.
 
-On the phone, **Choose files** lets you take photos of a question paper with the camera.
+## Good to know
 
-## Where your files are kept
-
-- Uploaded PDFs/photos are saved in the `uploads/` folder
-- The list of semesters, subjects and papers is in `data/db.json`
-
-Back up these two folders (for example, copy them to Google Drive) so you don't lose anything.
-
-> There is no login, so anyone on the same Wi-Fi who knows the address can open it.
-> That's fine at home, but be careful on college or public Wi-Fi.
+There's no login, so anyone on the same Wi-Fi who knows the address can open it. That's fine at home, but be careful on college or public Wi-Fi.
